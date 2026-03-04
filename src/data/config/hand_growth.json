@@ -1,0 +1,13 @@
+{
+  "single": { "chips_inc": 1, "mult_inc": 0.03 },
+  "pair": { "chips_inc": 1, "mult_inc": 0.04 },
+  "triple": { "chips_inc": 1, "mult_inc": 0.05 },
+  "three_one": { "chips_inc": 1, "mult_inc": 0.06 },
+  "three_pair": { "chips_inc": 1, "mult_inc": 0.07 },
+  "straight": { "chips_inc": 2, "mult_inc": 0.08 },
+  "consecutive_pairs": { "chips_inc": 2, "mult_inc": 0.09 },
+  "four_two": { "chips_inc": 2, "mult_inc": 0.1 },
+  "airplane": { "chips_inc": 2, "mult_inc": 0.11 },
+  "bomb": { "chips_inc": 3, "mult_inc": 0.13 },
+  "rocket": { "chips_inc": 3, "mult_inc": 0.15 }
+}

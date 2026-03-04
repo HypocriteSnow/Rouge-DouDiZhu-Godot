@@ -1,0 +1,13 @@
+{
+  "single": { "name": "单张", "base_chips": 8, "mult": 1.0 },
+  "pair": { "name": "一对", "base_chips": 12, "mult": 1.35 },
+  "triple": { "name": "三不带", "base_chips": 16, "mult": 1.65 },
+  "three_one": { "name": "三带一", "base_chips": 20, "mult": 1.9 },
+  "three_pair": { "name": "三带一对", "base_chips": 24, "mult": 2.15 },
+  "straight": { "name": "顺子", "base_chips": 28, "mult": 2.35 },
+  "consecutive_pairs": { "name": "连对", "base_chips": 32, "mult": 2.6 },
+  "four_two": { "name": "四带二", "base_chips": 36, "mult": 2.85 },
+  "airplane": { "name": "飞机", "base_chips": 40, "mult": 3.15 },
+  "bomb": { "name": "炸弹", "base_chips": 48, "mult": 3.7 },
+  "rocket": { "name": "王炸", "base_chips": 56, "mult": 4.4 }
+}

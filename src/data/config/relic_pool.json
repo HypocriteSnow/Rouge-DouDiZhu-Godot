@@ -1,0 +1,14 @@
+[
+  { "id": "blue_ink_compass", "name": "墨迹罗盘", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "blue_glass_die", "name": "玻璃骰", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "blue_worn_badge", "name": "旧徽章", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "blue_tea_token", "name": "茶馆筹码", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "blue_folded_map", "name": "折叠地图", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "blue_metal_clip", "name": "金属夹", "rarity": "blue", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "purple_midnight_clock", "name": "午夜钟芯", "rarity": "purple", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "purple_hollow_seal", "name": "镂空封印", "rarity": "purple", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "purple_orchid_coin", "name": "兰纹币", "rarity": "purple", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "purple_crystal_feather", "name": "晶羽", "rarity": "purple", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "orange_ancient_joker", "name": "远古鬼牌", "rarity": "orange", "description": "开发中：暂无效果。", "effect_type": "none" },
+  { "id": "orange_royal_contract", "name": "王室契约", "rarity": "orange", "description": "开发中：暂无效果。", "effect_type": "none" }
+]

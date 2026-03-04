@@ -1,0 +1,5 @@
+{
+  "normal": { "blue": 78, "purple": 20, "orange": 2 },
+  "elite": { "blue": 50, "purple": 40, "orange": 10 },
+  "boss": { "blue": 25, "purple": 45, "orange": 30 }
+}
